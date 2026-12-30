@@ -1,18 +1,24 @@
 {
+  "versionName": "1.2.0",
   "assets": {
-    "customer": {
-      "url": "https://github.com/TANUSHREE0071/poha-window-express-apk-releases/releases/download/v1.1.6/poha-window-express-customer.apk",
-      "sha256": "0468d19f4e3dcf171a7704af05f0ba91b6b04b14e5d456fa2d65c22e7eac74a3",
-      "versionName": "1.1.6",
-      "versionCode": 17
+    "delivery": {
+      "sha256": "4ca93ab669f7d0e0786fef08b6c8feff5c8ea6ee855341ce0d5b6ba62251028b",
+      "versionName": "0.4.0",
+      "url": "https://github.com/TANUSHREE0071/poha-window-express-apk-releases/releases/download/v1.2.0/poha-window-express-delivery.apk",
+      "versionCode": 6
     },
     "owner": {
-      "url": "https://github.com/TANUSHREE0071/poha-window-express-apk-releases/releases/download/v1.1.6/poha-window-express-owner.apk",
       "sha256": "a767c260579bb35a565d50d531436b1f36fe51bcecf721fab06a35beb7e9d670",
       "versionName": "0.4.2",
+      "url": "https://github.com/TANUSHREE0071/poha-window-express-apk-releases/releases/download/v1.2.0/poha-window-express-owner.apk",
       "versionCode": 15
+    },
+    "customer": {
+      "sha256": "0468d19f4e3dcf171a7704af05f0ba91b6b04b14e5d456fa2d65c22e7eac74a3",
+      "versionName": "1.1.6",
+      "url": "https://github.com/TANUSHREE0071/poha-window-express-apk-releases/releases/download/v1.2.0/poha-window-express-customer.apk",
+      "versionCode": 17
     }
   },
-  "versionName": "1.1.6",
   "versionCode": 17
 }
